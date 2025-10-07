@@ -689,6 +689,58 @@
             color: #FF6B6B;
         }
 
+        /* Videos Section */
+        .videos-section {
+            padding: 80px 40px;
+            background: linear-gradient(135deg, #20B2AA, #17a2a2);
+            color: white;
+            text-align: center;
+        }
+
+        .videos-section h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .videos-intro {
+            font-size: 1.3rem;
+            margin-bottom: 50px;
+            opacity: 0.95;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .video-wrapper {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 15px;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255,255,255,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .video-wrapper:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .video-wrapper video {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            background: #000;
+            aspect-ratio: 9/16;
+            object-fit: cover;
+        }
+
         /* Responsive */
         @media (max-width: 768px) {
             .header h1 {
@@ -895,6 +947,44 @@
             
             <div class="guarantee-image" style="margin-top: 40px;">
                 <img src="./ReyPato006_pescando.png" alt="Niño escaneando QR y recibiendo premio" class="guarantee-img">
+            </div>
+        </section>
+
+        <!-- Videos Section -->
+        <section class="videos-section">
+            <h2>Mira El Rey Pato en Acción</h2>
+            <p class="videos-intro">Descubre la emoción y diversión que genera en eventos reales</p>
+            <div class="videos-grid">
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="./VID-20250820-WA0001.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="./VID-20250820-WA0002.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="./VID-20250820-WA0003.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="./VID-20250820-WA0004.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="./VID-20250820-WA0006.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
             </div>
         </section>
 
